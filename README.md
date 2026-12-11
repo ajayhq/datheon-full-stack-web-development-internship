@@ -34,4 +34,4 @@ Hosted with GitHub Pages: Settings → Pages → deploy from the `main` branch (
 https://<your-username>.github.io/Datheon_Full_Stack_Web_Development_Internship/
 
 ## Author
-Your Name – [GitHub](https://github.com/<your-username>)
+Ajay g – [GitHub](https://github.com/ajayhq)
