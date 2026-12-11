@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Task Planner</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+ <h1>Task Planner</h1>
+ <p class="muted" id="summary"></p>
+ <p class="late" id="warn" role="alert"></p>
+ <form id="add" class="fields">
+  <input class="title" id="title" placeholder="What needs doing?" aria-label="Task title" maxlength="200" required>
+  <select id="category" aria-label="Category"></select>
+  <input type="date" id="due" aria-label="Due date">
+  <button class="primary">Add task</button>
+ </form>
+ <div class="bar">
+  <input type="search" id="search" placeholder="Search tasks" aria-label="Search tasks">
+  <select id="catFilter" aria-label="Filter by category"><option value="All">All categories</option></select>
+ </div>
+ <div class="bar tabs" id="tabs">
+  <button type="button" data-f="All">All</button>
+  <button type="button" data-f="Active">Active</button>
+  <button type="button" data-f="Completed">Completed</button>
+ </div>
+ <ul id="list"></ul>
+ <div class="foot"><p class="muted">Drag ⠿ to reorder, or focus it and use the arrow keys.</p><button type="button" class="act" id="clear">Delete completed</button></div>
+</main>
+<div id="toast" role="status" hidden><span></span><button type="button">Undo</button></div>
+<script src="script.js"></script>
+</body>
+</html>
